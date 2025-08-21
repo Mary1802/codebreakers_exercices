@@ -10,4 +10,3 @@ del noms_etudiants["Charlie"]
 
 for key, value in noms_etudiants.items():
     print(key,":" ,value)
-    break
